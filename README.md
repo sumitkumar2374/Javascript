@@ -1,5 +1,3 @@
-here are the short list for graph 
-
 # 🚀 JavaScript Learning Journey 
 
 Welcome to my `JavaScript repository`!  
