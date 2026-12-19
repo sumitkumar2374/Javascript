@@ -3,7 +3,8 @@
 - 1st/2nd commit list
 - 3rd commit list for attaching some imp file
 - 4th commit list for preview
-- 5th commit list for check 
+- 5th commit list for check
+- 6th commit list for changes 
  
  # 🚀 JavaScript Learning Journey   
 
