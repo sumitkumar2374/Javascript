@@ -1,12 +1,4 @@
-# Here are the commit list for contribution graph 
-
-- 1st/2nd commit list
-- 3rd commit list for attaching some imp file
-- 4th commit list for preview
-- 5th commit list for check
-- 6th commit list for changes 
- 
- # 🚀 JavaScript Learning Journey   
+# 🚀 JavaScript Learning Journey   
 
 Welcome to my `JavaScript repository`!  
 This repo contains my complete learning journey of JavaScript — from basics to advanced concepts, along with practice `problems` and `mini projects`.
