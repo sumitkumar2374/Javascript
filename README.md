@@ -1,7 +1,8 @@
 # Here are the commit list for contribution graph 
 
 - 1st/2nd commit
-- 3rd commit list to attach 
+- 3rd commit list to attach
+- 4th commit list preview 
 
 # 🚀 JavaScript Learning Journey   
 
