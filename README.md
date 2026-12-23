@@ -2,7 +2,8 @@
 
 - 1st/2nd commit
 - 3rd commit list
-- 4th commit list to add 
+- 4th commit list to add
+- 5th commit list to preview files  
 
 # 🚀 JavaScript Learning Journey   
 
