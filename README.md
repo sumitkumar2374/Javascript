@@ -1,3 +1,5 @@
+# Here are the commit list to contribution graph 
+
 # 🚀 JavaScript Learning Journey    
 
 Welcome to my **JavaScript repository**!   
