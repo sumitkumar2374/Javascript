@@ -2,7 +2,8 @@
 
 - 1st/2nd commit list
 - 3rd commit list to preview
-- 4th commit list to check 
+- 4th commit list to check
+- 5th commit list to change 
 
 # 🚀 JavaScript Learning Journey    
 
