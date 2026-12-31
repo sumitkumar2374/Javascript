@@ -1,10 +1,3 @@
-# Here are the commit list to contribution graph 
-
-- 1st/2nd commit
-- 3rd commit list to add some imp file
-- 4th commit list to preview
-- 5th commit list to check 
-
 # 🚀 JavaScript Learning Journey    
 
 Welcome to my **JavaScript repository**!   
