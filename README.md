@@ -1,6 +1,7 @@
 # Here are the commit list to contribution graph 
 
-- 1st/2nd commit 
+- 1st/2nd commit
+- 3rd commit list to add some imp file 
 
 # 🚀 JavaScript Learning Journey    
 
